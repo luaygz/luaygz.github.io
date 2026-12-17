@@ -160,7 +160,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .bullets b { color: var(--fg); font-weight: 650; }
 
-.two-col { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; margin-top: 16px; }
+.two-col { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; margin-top: 16px; align-items: start; }
 .panel { padding: 24px 28px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
 .panel h3 { font-size: 1rem; font-weight: 700; margin-bottom: 14px; }
 .skills { display: grid; gap: 14px; }
@@ -292,4 +292,10 @@ pre {
   .flow { font-size: 0.8rem; }
   .also { padding: 18px 20px; }
   .contact { padding: 32px 20px; margin-top: 56px; }
+}
+
+/* Narrow phones */
+@media (max-width: 380px) {
+  .nav { gap: 0; }
+  .nav a { padding: 6px 5px; font-size: 0.84rem; }
 }
